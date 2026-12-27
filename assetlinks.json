@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.indiapowerlaundry.app",
+        "sha256_cert_fingerprints": ["41:F1:8E:FE:32:33:D7:9B:F2:16:BF:9A:6C:78:64:7B:B7:AD:FD:FB:67:F8:BA:5B:79:3C:6E:64:12:38:72:63"]
+      }
+    }]
